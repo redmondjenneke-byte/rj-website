@@ -13,6 +13,17 @@ function esc(s = "") {
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   }[c]));
 }
+function isoDate(value, file, field) {
+  const result = value instanceof Date
+    ? value.toISOString().slice(0, 10)
+    : String(value).trim();
+
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(result)) {
+    throw new Error(`${field} must be YYYY-MM-DD in ${file}`);
+  }
+
+  return result;
+}
 function dateText(value) {
   const d = new Date(`${value}T00:00:00`);
   if (Number.isNaN(d.getTime())) return value;
@@ -79,12 +90,19 @@ for (const file of entries) {
   if (!d.title || !d.description || !slug || !d.date) {
     throw new Error(`Missing required title, description, slug or date in ${file}`);
   }
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(d.date))) {
-    throw new Error(`Date must be YYYY-MM-DD in ${file}`);
-  }
-  const modifiedDate = d.modifiedDate || d.date;
+  const date = isoDate(d.date, file, "Publication date");
+  const modifiedDate = isoDate(d.modifiedDate || d.date, file, "Last reviewed date");
   const bodyHtml = marked.parse(parsed.content);
-  articles.push({ title: String(d.title), description: String(d.description), slug, date: String(d.date), modifiedDate: String(modifiedDate), author: String(d.author || "Redmond Jenneke"), bodyHtml });
+
+  articles.push({
+    title: String(d.title),
+    description: String(d.description),
+    slug,
+    date,
+    modifiedDate,
+    author: String(d.author || "Redmond Jenneke"),
+    bodyHtml
+  });
 }
 const seen = new Set();
 for (const a of articles) {
