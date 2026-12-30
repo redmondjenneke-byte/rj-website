@@ -3,9 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
   <title>Redmond Jenneke | Insights Editor</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 40px;
+      color: #17243a;
+    }
+    #status {
+      padding: 20px;
+      background: #f1f4f8;
+      border-radius: 8px;
+    }
+  </style>
 </head>
 <body>
-  <script src="https://cdn.jsdelivr.net/npm/decap-cms@3.17.0/dist/decap-cms.js"></script>
+  <div id="status">Loading Redmond Jenneke Insights Editor...</div>
+
+  <script>
+    window.addEventListener("error", function(event) {
+      document.getElementById("status").textContent =
+        "CMS loading error: " + event.message;
+    });
+  </script>
+
+  <script
+    src="https://unpkg.com/decap-cms@3.17.0/dist/decap-cms.js"
+    onerror="document.getElementById('status').textContent='Unable to load Decap CMS from the CDN. Please check the connection.'">
+  </script>
 </body>
 </html>
