@@ -8,9 +8,9 @@ a{color:var(--n)}
 .hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:12px 5%;background:var(--n);color:#fff}
 .hd a{color:#fff;text-decoration:none}
 .brand{display:flex;gap:10px;align-items:center}
-.brand b{display:block;font-family:Georgia,serif}
+.brand b{display:block;font-family:system-ui,Segoe UI,Arial,sans-serif}
 .brand small{color:var(--g)}
-.mono{border:2px solid var(--g);color:var(--g);padding:6px 8px;font-family:Georgia,serif;font-weight:700}
+.mono{border:2px solid var(--g);color:var(--g);padding:6px 8px;font-family:system-ui,Segoe UI,Arial,sans-serif;font-weight:700}
 .nv{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
 .ph{font-weight:700;color:var(--g)!important}
 .tg{display:none;background:none;border:1px solid var(--g);color:#fff;padding:8px 12px}
