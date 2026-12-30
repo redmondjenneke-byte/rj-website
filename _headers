@@ -1,4 +1,9 @@
 
+/admin/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https://avatars.githubusercontent.com; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://sb.decapcms.org https://*.supabase.co https://api.github.com https://turbo.decapcms.org; frame-src 'self' https://turbo.decapcms.org; form-action 'self' https://turbo.decapcms.org; frame-ancestors 'none'; object-src 'none'; base-uri 'self'
+
 /*
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
@@ -6,14 +11,3 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=31536000
   Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; form-action 'self'; frame-ancestors 'none'
-
-/admin/*
-  X-Content-Type-Options: nosniff
-  X-Frame-Options: DENY
-  Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Strict-Transport-Security: max-age=31536000
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https://avatars.githubusercontent.com; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://sb.decapcms.org https://*.supabase.co https://api.github.com https://turbo.decapcms.org; frame-src 'self' https://turbo.decapcms.org; form-action 'self' https://turbo.decapcms.org; frame-ancestors 'none'; object-src 'none'; base-uri 'self'
-
-/css/*
-  Cache-Control: public, max-age=31536000, immutable
