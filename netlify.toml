@@ -6,12 +6,12 @@
 [[headers]]
   for = "/admin/*"
   [headers.values]
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https://avatars.githubusercontent.com; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://sb.decapcms.org https://*.supabase.co https://api.github.com https://turbo.decapcms.org; frame-src 'self' https://turbo.decapcms.org; form-action 'self' https://turbo.decapcms.org; frame-ancestors 'none'; object-src 'none'; base-uri 'self'"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https://avatars.githubusercontent.com; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://sb.decapcms.org https://*.supabase.co https://api.github.com https://turbo.decapcms.org; frame-src 'self' https://turbo.decapcms.org; form-action 'self' https://turbo.decapcms.org; frame-ancestors 'none'; object-src 'none'; base-uri 'self'"
 
 [[headers]]
   for = "/admin"
   [headers.values]
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https://avatars.githubusercontent.com; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://sb.decapcms.org https://*.supabase.co https://api.github.com https://turbo.decapcms.org; frame-src 'self' https://turbo.decapcms.org; form-action 'self' https://turbo.decapcms.org; frame-ancestors 'none'; object-src 'none'; base-uri 'self'"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https://avatars.githubusercontent.com; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://sb.decapcms.org https://*.supabase.co https://api.github.com https://turbo.decapcms.org; frame-src 'self' https://turbo.decapcms.org; form-action 'self' https://turbo.decapcms.org; frame-ancestors 'none'; object-src 'none'; base-uri 'self'"
 
 [[redirects]]
   from = "/*"
