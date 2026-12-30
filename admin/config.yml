@@ -1,0 +1,32 @@
+backend:
+  name: turbo-github
+  turbo_site_id: 5ce13ffd-4e43-4cc9-861c-5eb11f3e871b
+  branch: main
+
+local_backend: false
+
+media_folder: "images/insights"
+public_folder: "/images/insights"
+
+publish_mode: simple
+
+collections:
+  - name: "insights"
+    label: "Insights articles"
+    label_singular: "Insights article"
+    folder: "content/insights"
+    create: true
+    delete: false
+    slug: "{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    summary: "{{title}} — {{date}}"
+    sortable_fields: ["date", "title"]
+    fields:
+      - { label: "Article title", name: "title", widget: "string" }
+      - { label: "Short description (SEO)", name: "description", widget: "text" }
+      - { label: "URL slug", name: "slug", widget: "string", hint: "Lowercase words separated by hyphens. This becomes /insights/your-slug/." }
+      - { label: "Publication date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: "Last reviewed date", name: "modifiedDate", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: "Author", name: "author", widget: "string", default: "Redmond Jenneke" }
+      - { label: "Article content", name: "body", widget: "markdown" }

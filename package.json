@@ -1,0 +1,13 @@
+{
+  "name": "redmond-jenneke-insights-publisher",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Builds new Redmond Jenneke Insights articles from Decap CMS Markdown entries.",
+  "scripts": {
+    "build": "node scripts/build-insights.js"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "marked": "^15.0.7"
+  }
+}
