@@ -130,15 +130,3 @@ Redmond Jenneke Investigation Services provides professional investigation servi
 Whether you are an individual seeking clarity or a business requiring independent enquiries, the first step is to establish what needs to be investigated and whether a suitable lawful approach is available.
 
 If you have an issue that requires independent investigation, you can make an initial enquiry to discuss your circumstances.
-
-**Redmond Jenneke Investigation Services**
-
-Sydney, NSW
-
-Phone: 02 8015 2987
-
-Email: [redmond.jenneke@icloud.com](mailto:redmond.jenneke@icloud.com)
-
-Website: <https://redmondjenneke.com.au/>
-
-*All investigations are subject to applicable licensing requirements, privacy obligations and relevant NSW and Australian laws.*
